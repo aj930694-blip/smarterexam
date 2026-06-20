@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<div class="container">
+    <h1>Online Examination</h1>
+    <video id="video" width="600" height="400" autoplay muted playsinline></video>
+    <div id="warning"></div>
+    <hr>
+
+    <h2>Sample Questions</h2>
+    <form>
+        <label for="q1">1. What is Artificial Intelligence?</label>
+        <textarea id="q1" rows="4"></textarea>
+
+        <label for="q2">2. Explain Machine Learning.</label>
+        <textarea id="q2" rows="4"></textarea>
+
+        <br><br>
+        <button type="button">Submit Exam</button>
+    </form>
+</div>
+<script src="{% static 'js/monitor.js' %}"></script>
+</body>
+</html>
